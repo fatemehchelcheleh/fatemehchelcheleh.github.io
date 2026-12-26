@@ -1,239 +1,1165 @@
 <!DOCTYPE html>
-
 <html lang="en">
-
 <head>
-
   <meta charset="UTF-8">
-
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <meta name="description" content="Academic portfolio of Fatemeh Chelcheleh, an economics researcher specializing in development economics, health technology demand, and applied econometric analysis.">
+  <meta name="author" content="Fatemeh Chelcheleh">
+  <meta name="theme-color" content="#14263d">
   <title>Fatemeh Chelcheleh | Academic Portfolio</title>
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
   <style>
+    :root {
+      --navy: #14263d;
+      --navy-light: #203a57;
+      --gold: #b49a68;
+      --gold-light: #d3bd91;
+      --ivory: #f8f6f0;
+      --paper: #fffefa;
+      --ink: #263445;
+      --muted: #78818a;
+      --line: #e8e3d8;
+      --white: #ffffff;
+      --serif: "Playfair Display", Georgia, serif;
+      --sans: "DM Sans", Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
 
     body {
+      background: var(--ivory);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
 
-      margin: 0;
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
-      font-family: Arial, sans-serif;
+    .container {
+      width: min(1120px, 88%);
+      margin: auto;
+    }
 
-      background: #f7f8fa;
+    .topbar {
+      background: var(--navy);
+      color: #e9e5db;
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 10px 0;
+    }
 
-      color: #263445;
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+    }
 
-      line-height: 1.8;
-
+    .topbar .gold {
+      color: var(--gold-light);
     }
 
     header {
+      background: rgba(255,254,250,.97);
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(12px);
+    }
 
-      background: #172b4d;
+    .nav {
+      min-height: 82px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 25px;
+    }
 
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      flex-shrink: 0;
+    }
+
+    .monogram {
+      width: 43px;
+      height: 43px;
+      border: 1px solid var(--gold);
+      color: var(--navy);
+      display: grid;
+      place-items: center;
+      font-family: var(--serif);
+      font-size: 18px;
+      letter-spacing: -1px;
+    }
+
+    .brand-name {
+      font-family: var(--serif);
+      font-size: 16px;
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    .brand-subtitle {
+      display: block;
+      font-size: 9px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 1px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 23px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 11px;
+      color: #596473;
+      letter-spacing: .5px;
+      transition: color .2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .menu-toggle {
+      display: none;
+      border: 1px solid var(--line);
+      background: transparent;
+      color: var(--navy);
+      padding: 8px 12px;
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    .hero {
+      background:
+        linear-gradient(90deg, rgba(15,31,49,.97) 0%, rgba(15,31,49,.88) 58%, rgba(15,31,49,.62) 100%),
+        url("https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=2000&q=85") center/cover;
+      color: var(--white);
+      min-height: 570px;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -100px;
+      bottom: -180px;
+      width: 520px;
+      height: 520px;
+      border: 1px solid rgba(212,190,145,.2);
+      border-radius: 50%;
+      box-shadow: 0 0 0 45px rgba(212,190,145,.035),
+                  0 0 0 90px rgba(212,190,145,.025);
+    }
+
+    .hero-content {
+      max-width: 760px;
+      padding: 100px 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    .eyebrow {
+      color: var(--gold-light);
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 11px;
+      font-weight: 600;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: clamp(42px, 7vw, 76px);
+      line-height: 1.12;
+      letter-spacing: -1.5px;
+      margin-bottom: 25px;
+    }
+
+    .hero h1 span {
+      color: var(--gold-light);
+    }
+
+    .hero-description {
+      max-width: 610px;
+      color: #d6dce2;
+      font-size: 15px;
+      line-height: 1.9;
+      margin-bottom: 35px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 13px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 12px 23px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.1px;
+      text-transform: uppercase;
+      transition: .25s;
+    }
+
+    .button-primary {
+      background: var(--gold);
+      color: var(--navy);
+      border: 1px solid var(--gold);
+    }
+
+    .button-primary:hover {
+      background: var(--gold-light);
+    }
+
+    .button-outline {
+      border: 1px solid rgba(255,255,255,.55);
       color: white;
-
-      text-align: center;
-
-      padding: 65px 20px;
-
     }
 
-    header h1 {
-
-      font-size: 34px;
-
-      margin-bottom: 5px;
-
+    .button-outline:hover {
+      border-color: var(--gold-light);
+      color: var(--gold-light);
     }
 
-    header p {
-
-      color: #d7e2f0;
-
+    .section {
+      padding: 90px 0;
     }
 
-    nav {
-
-      background: white;
-
-      padding: 15px;
-
-      text-align: center;
-
-      border-bottom: 1px solid #e5e8ed;
-
+    .section-white {
+      background: var(--paper);
     }
 
-    nav a {
-
-      color: #294c72;
-
-      text-decoration: none;
-
-      margin: 0 12px;
-
-      font-size: 14px;
-
+    .section-heading {
+      margin-bottom: 42px;
     }
 
-    main {
-
-      max-width: 850px;
-
-      margin: 35px auto;
-
-      padding: 0 20px;
-
-    }
-
-    section {
-
-      background: white;
-
-      padding: 25px;
-
-      margin-bottom: 20px;
-
-      border-radius: 12px;
-
+    .section-label {
+      color: var(--gold);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
     }
 
     h2 {
+      font-family: var(--serif);
+      font-weight: 500;
+      color: var(--navy);
+      font-size: clamp(29px, 4vw, 42px);
+      line-height: 1.25;
+    }
 
-      color: #203d60;
+    .heading-line {
+      width: 55px;
+      height: 2px;
+      background: var(--gold);
+      margin-top: 19px;
+    }
 
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.4fr .8fr;
+      gap: 65px;
+      align-items: start;
+    }
+
+    .about-text {
+      color: #596473;
+      font-size: 14px;
+      line-height: 2;
+    }
+
+    .about-text p + p {
+      margin-top: 17px;
+    }
+
+    .profile-note {
+      background: var(--ivory);
+      border-left: 3px solid var(--gold);
+      padding: 25px 27px;
+    }
+
+    .profile-note h3 {
+      font-family: var(--serif);
+      font-size: 19px;
+      color: var(--navy);
+      margin-bottom: 13px;
+    }
+
+    .profile-note p {
+      color: #66717d;
+      font-size: 12px;
+      line-height: 1.9;
+    }
+
+    .education-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .education-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      padding: 30px;
+      position: relative;
+    }
+
+    .education-card::before {
+      content: "";
+      width: 3px;
+      height: 42px;
+      background: var(--gold);
+      position: absolute;
+      top: 30px;
+      left: 0;
+    }
+
+    .date {
+      color: var(--gold);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1.7px;
+      text-transform: uppercase;
+      margin-bottom: 13px;
+    }
+
+    .education-card h3,
+    .project-card h3,
+    .publication-card h3,
+    .experience-card h3 {
+      font-family: var(--serif);
+      color: var(--navy);
+      font-size: 21px;
+      line-height: 1.45;
+      font-weight: 600;
+      margin-bottom: 9px;
+    }
+
+    .education-card p,
+    .project-card p,
+    .publication-card p,
+    .experience-card p {
+      color: #69737e;
+      font-size: 12px;
+      line-height: 1.9;
+    }
+
+    .subheading {
+      color: var(--navy);
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.4px;
+      margin-top: 14px;
+      margin-bottom: 5px;
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .project-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      padding: 32px;
+      transition: transform .25s, box-shadow .25s;
+    }
+
+    .project-card:hover,
+    .publication-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 35px rgba(20,38,61,.07);
+    }
+
+    .project-number {
+      font-family: var(--serif);
+      color: var(--gold);
+      font-size: 35px;
+      margin-bottom: 15px;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 19px;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #f0eee7;
+      color: #596473;
+      font-size: 9px;
+      letter-spacing: .5px;
+      padding: 6px 10px;
+    }
+
+    .ethics {
+      border-top: 1px solid var(--line);
+      margin-top: 20px;
+      padding-top: 15px;
+      color: #68746d;
+      font-size: 11px;
+    }
+
+    .publication-list {
+      display: grid;
+      gap: 18px;
+    }
+
+    .publication-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      padding: 28px 32px;
+      display: grid;
+      grid-template-columns: 55px 1fr;
+      gap: 20px;
+      transition: .25s;
+    }
+
+    .publication-index {
+      font-family: var(--serif);
+      font-size: 28px;
+      color: var(--gold);
+    }
+
+    .publication-card h3 {
+      font-size: 19px;
+    }
+
+    .authors {
+      color: #6d7782;
+      font-size: 11px;
+      margin: 9px 0;
+    }
+
+    .status {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 5px 10px;
+      background: #edf2ed;
+      color: #536e59;
+      font-size: 9px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+
+    .status-review {
+      background: #f4efe4;
+      color: #8a7043;
+    }
+
+    .experience-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .experience-card {
+      padding: 27px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+    }
+
+    .experience-card h3 {
+      font-size: 18px;
+    }
+
+    .experience-card .date {
+      margin-bottom: 9px;
+    }
+
+    .skills-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+    }
+
+    .skill-group h3 {
+      font-family: var(--serif);
+      color: var(--navy);
+      font-size: 21px;
+      margin-bottom: 19px;
+    }
+
+    .skill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill {
+      border: 1px solid #dcd7ca;
+      padding: 10px 14px;
+      color: #596473;
+      background: var(--paper);
+      font-size: 11px;
+    }
+
+    .contact-section {
+      background: var(--navy);
+      color: white;
+      padding: 80px 0;
+    }
+
+    .contact-section h2 {
+      color: white;
+    }
+
+    .contact-section .section-label {
+      color: var(--gold-light);
+    }
+
+    .contact-intro {
+      color: #c6ced7;
+      max-width: 600px;
+      font-size: 13px;
+      margin-top: 17px;
+      line-height: 1.9;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+      margin-top: 38px;
+    }
+
+    .contact-item {
+      border: 1px solid rgba(255,255,255,.17);
+      padding: 22px;
+      transition: .2s;
+    }
+
+    .contact-item:hover {
+      border-color: var(--gold);
+    }
+
+    .contact-item span {
+      display: block;
+      color: var(--gold-light);
+      font-size: 9px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 9px;
+    }
+
+    .contact-item strong {
+      font-size: 12px;
+      font-weight: 500;
+      overflow-wrap: anywhere;
     }
 
     footer {
-
-      text-align: center;
-
-      padding: 25px;
-
-      color: #718096;
-
+      background: #0e1c2d;
+      color: #9ca8b5;
+      padding: 23px 0;
+      font-size: 10px;
+      letter-spacing: .7px;
     }
 
-  </style>
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
 
+    .footer-inner span {
+      color: var(--gold-light);
+    }
+
+    @media (max-width: 850px) {
+      .nav-links {
+        gap: 13px;
+      }
+
+      .nav-links a {
+        font-size: 10px;
+      }
+
+      .about-grid {
+        gap: 35px;
+      }
+    }
+
+    @media (max-width: 700px) {
+      .container {
+        width: 89%;
+      }
+
+      .topbar-inner {
+        font-size: 9px;
+        letter-spacing: 1px;
+      }
+
+      .nav {
+        min-height: 72px;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        right: 0;
+        background: var(--paper);
+        border-bottom: 1px solid var(--line);
+        padding: 18px 6%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .nav-links a {
+        font-size: 12px;
+      }
+
+      .hero {
+        min-height: 540px;
+        background-position: 58% center;
+      }
+
+      .hero-content {
+        padding: 85px 0;
+      }
+
+      .hero-description {
+        font-size: 13px;
+      }
+
+      .section {
+        padding: 67px 0;
+      }
+
+      .about-grid,
+      .education-list,
+      .project-grid,
+      .experience-grid,
+      .skills-layout,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .about-grid {
+        gap: 27px;
+      }
+
+      .education-card,
+      .project-card {
+        padding: 25px;
+      }
+
+      .publication-card {
+        grid-template-columns: 35px 1fr;
+        gap: 13px;
+        padding: 23px 18px;
+      }
+
+      .publication-card h3 {
+        font-size: 17px;
+      }
+
+      .contact-grid {
+        gap: 11px;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<header>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Independent Academic Portfolio</span>
+      <span class="gold">Economics · Research · Analysis</span>
+    </div>
+  </div>
 
-  <h1>Fatemeh Chelcheleh</h1>
+  <header>
+    <div class="container nav">
+      <a href="#home" class="brand">
+        <div class="monogram">FC</div>
+        <div>
+          <div class="brand-name">Fatemeh Chelcheleh</div>
+          <span class="brand-subtitle">Academic Portfolio</span>
+        </div>
+      </a>
 
-  <p>Economics Researcher | Academic Portfolio</p>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" onclick="toggleMenu()">☰</button>
 
-  <p>اقتصاددان و پژوهشگر | وب‌سایت علمی و پژوهشی</p>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
 
-</header>
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow">Economics Researcher</div>
+          <h1>Fatemeh<br><span>Chelcheleh</span></h1>
+          <p class="hero-description">
+            Research in Economics, with a focus on Development Economics,
+            Health Technology Demand, and Applied Econometric Analysis.
+            Exploring the economic dimensions of healthcare technologies
+            through empirical research and quantitative methods.
+          </p>
+          <div class="hero-actions">
+            <a href="#research" class="button button-primary">Explore Research</a>
+            <a href="#contact" class="button button-outline">Get in Touch</a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<nav>
+    <section class="section section-white" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-label">Profile</div>
+          <h2>About</h2>
+          <div class="heading-line"></div>
+        </div>
 
-  <a href="#about">About</a>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              Fatemeh Chelcheleh is an economics researcher with an academic
+              background in Economics and Development and Planning. Her
+              research has focused on the demand for advanced health
+              technologies across developed and developing countries,
+              combining economic analysis with empirical investigation.
+            </p>
+            <p>
+              Her research experience includes cross-country panel data
+              analysis and time-series econometric research on healthcare
+              technology demand. She has contributed to research projects
+              involving health technology assessment, economic evaluation,
+              data analysis, and academic writing.
+            </p>
+            <p>
+              Her academic experience also includes student research
+              leadership, editorial work, teaching, and the organization
+              of academic and professional training activities.
+            </p>
+          </div>
 
-  <a href="#research">Research</a>
+          <aside class="profile-note">
+            <h3>Academic Profile</h3>
+            <p>
+              Economics<br>
+              Development and Planning<br>
+              Health Technology Research<br>
+              Applied Econometrics<br>
+              Quantitative Analysis<br>
+              Academic Research and Writing
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
 
-  <a href="#education">Education</a>
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-label">Academic Background</div>
+          <h2>Education</h2>
+          <div class="heading-line"></div>
+        </div>
 
-  <a href="#publications">Publications</a>
+        <div class="education-list">
+          <article class="education-card">
+            <div class="date">2023 – 2025</div>
+            <h3>Master of Science in Economics</h3>
+            <p>Field: Development Economics</p>
+            <p>Specialization: Development and Planning</p>
+          </article>
 
-  <a href="#contact">Contact</a>
+          <article class="education-card">
+            <div class="date">2019 – 2023</div>
+            <h3>Bachelor of Science in Economics</h3>
+            <p>Field: Economics</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-</nav>
+    <section class="section section-white" id="research">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-label">Selected Academic Work</div>
+          <h2>Research Projects</h2>
+          <div class="heading-line"></div>
+        </div>
 
-<main>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-number">01</div>
+            <div class="date">Master's Thesis · 2000–2024</div>
+            <h3>
+              Evaluating the Demand for Innovative Health Technologies
+              in Developed and Developing Countries: A Case Study of MRI,
+              CT Scanning, and Diagnostic Radiology
+            </h3>
+            <p class="subheading">Research Scope</p>
+            <p>
+              An empirical investigation of the demand for advanced
+              diagnostic health technologies across developed and
+              developing countries, examining economic and healthcare
+              factors associated with technology demand.
+            </p>
+            <p class="subheading">Methodology</p>
+            <p>
+              Cross-country panel data analysis using Fixed Effects
+              and Random Effects models, alongside supporting
+              econometric tests and statistical procedures.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Panel Data</span>
+              <span class="tag">Fixed Effects</span>
+              <span class="tag">Random Effects</span>
+              <span class="tag">Health Economics</span>
+            </div>
+            <div class="ethics">
+              Research Ethics Approval: Approved · 23 July 2025
+            </div>
+          </article>
 
-  <section id="about">
+          <article class="project-card">
+            <div class="project-number">02</div>
+            <div class="date">Collaborative Research · 2000–2024</div>
+            <h3>
+              Demand for Advanced Health Technologies in Iran:
+              An Econometric Investigation
+            </h3>
+            <p class="subheading">Research Scope</p>
+            <p>
+              A separate research project conducted in collaboration
+              between the Ministry of Health and Medical Education
+              of Iran and Allameh Tabataba'i University. The study
+              investigates demand for seven advanced medical technologies
+              using annual Iranian data covering 2000–2024.
+            </p>
+            <p class="subheading">Research Contribution</p>
+            <p>
+              Contribution to econometric estimation, empirical analysis,
+              investigation of demand determinants, and academic
+              article writing.
+            </p>
+            <p class="subheading">Technologies Examined</p>
+            <p>
+              MRI, CT Scan, Diagnostic Radiology, Mammography,
+              PET Scan, Gamma Camera, and Radiotherapy.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Time-Series Econometrics</span>
+              <span class="tag">Iran</span>
+              <span class="tag">Health Technology</span>
+              <span class="tag">2000–2024</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-    <h2>About Me | درباره من</h2>
+    <section class="section" id="publications">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-label">Academic Contributions</div>
+          <h2>Publications</h2>
+          <div class="heading-line"></div>
+        </div>
 
-    <p>
+        <div class="publication-list">
+          <article class="publication-card">
+            <div class="publication-index">01</div>
+            <div>
+              <div class="date">2026 · Published</div>
+              <h3>The Application of Modern Health Technologies in Iran</h3>
+              <p class="authors">
+                Fatemeh Chelcheleh, Hojatollah Mirzaei,
+                Samira Motaghi, and AliReza Ghorbani.
+              </p>
+              <p>
+                Journal of Student Research Committee,
+                Sabzevar University of Medical Sciences.
+              </p>
+              <p class="authors">
+                Received: 27 June 2026 · Accepted: 02 November 2026
+              </p>
+              <span class="status">Published</span>
+            </div>
+          </article>
 
-      I am an economics researcher interested in health economics,
+          <article class="publication-card">
+            <div class="publication-index">02</div>
+            <div>
+              <div class="date">Research Article · Under Review</div>
+              <h3>
+                Comparative Assessment of the Demand for Advanced
+                Health Technology in Selected Developing and
+                Developed Countries
+              </h3>
+              <p class="authors">
+                Fatemeh Chelcheleh, Hojatollah Mirzaei,
+                Samira Motaghi, and AliReza Ghorbani.
+              </p>
+              <p>
+                Based on the master's thesis research. The revised
+                manuscript was submitted following peer review.
+              </p>
+              <span class="status status-review">
+                Revised Manuscript Submitted
+              </span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-      economic development, econometrics, and the evaluation of
+    <section class="section section-white" id="experience">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-label">Academic and Professional Activities</div>
+          <h2>Academic Experience</h2>
+          <div class="heading-line"></div>
+        </div>
 
-      advanced medical technologies.
+        <div class="experience-grid">
+          <article class="experience-card">
+            <div class="date">2021 – 2023</div>
+            <h3>Founding Editor-in-Chief and Secretary</h3>
+            <p>
+              Student Scientific Economics Journal. Founded and
+              contributed to the development of an academic
+              student publication, including editorial and
+              organizational responsibilities.
+            </p>
+          </article>
 
-    </p>
+          <article class="experience-card">
+            <div class="date">2021 – 2023</div>
+            <h3>Founder and First Secretary</h3>
+            <p>
+              Undergraduate Scientific Research Economics Association.
+              Established and coordinated academic activities
+              and student research initiatives.
+            </p>
+          </article>
 
-    <p dir="rtl">
+          <article class="experience-card">
+            <div class="date">June – August 2025</div>
+            <h3>Teaching Assistant</h3>
+            <p>
+              Development and Planning Economics. Academic
+              teaching support and assistance in course-related
+              educational activities.
+            </p>
+          </article>
 
-      من پژوهشگر اقتصاد هستم و به اقتصاد سلامت، توسعه اقتصادی،
+          <article class="experience-card">
+            <div class="date">Academic and Professional Activities</div>
+            <h3>Financial Markets Instructor</h3>
+            <p>
+              Delivered educational activities and training
+              related to financial markets and financial analysis.
+            </p>
+          </article>
 
-      اقتصادسنجی و ارزیابی فناوری‌های پیشرفته پزشکی علاقه‌مندم.
+          <article class="experience-card">
+            <div class="date">Academic Activities</div>
+            <h3>Academic Event Organizer</h3>
+            <p>
+              Organized educational events and workshops in
+              financial markets, research methodology,
+              and academic writing.
+            </p>
+          </article>
 
-    </p>
+          <article class="experience-card">
+            <div class="date">Academic Activities</div>
+            <h3>Economics Podcast Production</h3>
+            <p>
+              Contributed to the production of educational
+              economics podcasts and academic communication
+              activities.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-  </section>
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-label">Research Competencies</div>
+          <h2>Research & Technical Skills</h2>
+          <div class="heading-line"></div>
+        </div>
 
-  <section id="research">
+        <div class="skills-layout">
+          <div class="skill-group">
+            <h3>Quantitative & Econometric Methods</h3>
+            <div class="skill-list">
+              <span class="skill">Panel Data Analysis</span>
+              <span class="skill">Time-Series Analysis</span>
+              <span class="skill">Fixed Effects Models</span>
+              <span class="skill">Random Effects Models</span>
+              <span class="skill">Econometric Estimation</span>
+              <span class="skill">Data Analysis</span>
+              <span class="skill">Input–Output Analysis</span>
+            </div>
+          </div>
 
-    <h2>Research Interests | علایق پژوهشی</h2>
+          <div class="skill-group">
+            <h3>Software & Research Tools</h3>
+            <div class="skill-list">
+              <span class="skill">Stata</span>
+              <span class="skill">EViews</span>
+              <span class="skill">Python</span>
+              <span class="skill">Advanced Excel</span>
+              <span class="skill">LaTeX</span>
+              <span class="skill">Academic Writing</span>
+              <span class="skill">GitHub</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <ul>
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-label">Correspondence</div>
+          <h2>Contact</h2>
+          <div class="heading-line"></div>
+        </div>
 
-      <li>Health Economics</li>
+        <p class="contact-intro">
+          For academic correspondence, research collaboration,
+          and professional inquiries, please use the contact
+          channels below.
+        </p>
 
-      <li>Econometrics</li>
+        <div class="contact-grid">
+          <a class="contact-item" href="mailto:fchelcheleh@gmail.com">
+            <span>Email</span>
+            <strong>fchelcheleh@gmail.com</strong>
+          </a>
 
-      <li>Health Technology Assessment (HTA)</li>
+          <a class="contact-item"
+             href="https://www.linkedin.com/in/fatemeh-chelcheleh-15a90441b/"
+             target="_blank" rel="noopener noreferrer">
+            <span>LinkedIn</span>
+            <strong>Professional Profile ↗</strong>
+          </a>
 
-      <li>Economic Development and Planning</li>
+          <a class="contact-item"
+             href="https://orcid.org/0009-0006-7964-5814"
+             target="_blank" rel="noopener noreferrer">
+            <span>ORCID</span>
+            <strong>0009-0006-7964-5814 ↗</strong>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-      <li>Digital Health and Medical Innovation</li>
+  <footer>
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Fatemeh Chelcheleh. All rights reserved.</div>
+      <div>Academic Portfolio <span>·</span> Economics & Research</div>
+    </div>
+  </footer>
 
-    </ul>
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById("navLinks");
+      const button = document.querySelector(".menu-toggle");
+      const isOpen = menu.classList.toggle("open");
+      button.setAttribute("aria-expanded", isOpen);
+      button.textContent = isOpen ? "×" : "☰";
+    }
 
-  </section>
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.addEventListener("click", () => {
+        document.getElementById("navLinks").classList.remove("open");
+        document.querySelector(".menu-toggle").textContent = "☰";
+        document.querySelector(".menu-toggle").setAttribute("aria-expanded", "false");
+      });
+    });
 
-  <section id="education">
-
-    <h2>Education | تحصیلات</h2>
-
-    <p><strong>M.Sc. in Economics – Development and Planning</strong><br>
-
-    Allameh Tabataba’i University | 2023–2025</p>
-
-    <p><strong>B.Sc. in Economics</strong><br>
-
-    Islamic Azad University, West Tehran Branch | 2019–2023</p>
-
-  </section>
-
-  <section id="publications">
-
-    <h2>Research & Publications | پژوهش‌ها و مقالات</h2>
-
-    <p>
-
-      Research on the demand for advanced health technologies
-
-      in developed and developing countries.
-
-    </p>
-
-  </section>
-
-  <section id="contact">
-
-    <h2>Contact | ارتباط با من</h2>
-
-    <p>For academic and research inquiries, please contact me.</p>
-
-  </section>
-
-</main>
-
-<footer>
-
-  © 2026 Fatemeh Chelcheleh | Academic Portfolio
-
-</footer>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 
 </body>
-
 </html>
+
