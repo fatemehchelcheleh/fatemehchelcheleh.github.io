@@ -8,11 +8,13 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta name="google-site-verification" content="MYzjuzLsWhMJv1s3yEW9zFp05YivPgWhsVJ6VGBA_4M">
+  <!-- Google Search Console Verification -->
 
-  <title>Fatemeh Chelcheleh | Economics Researcher</title>
+  <meta name="google-site-verification" content="MeOGFgwLMBeYyCuXE8_9QlyM8I1G_1LLpQcXKiBjTWs">
 
-  <meta name="description" content="Official academic portfolio of Fatemeh Chelcheleh, Economics Researcher specializing in Development Economics, Health Technology Demand, Health Economics, and Applied Econometric Analysis.">
+  <title>Fatemeh Chelcheleh | Economics & Health Economics Researcher</title>
+
+  <meta name="description" content="Academic portfolio of Fatemeh Chelcheleh, an Economics Researcher working on Health Economics, Development Economics, Health Technology Assessment, and Applied Econometric Research.">
 
   <meta name="author" content="Fatemeh Chelcheleh">
 
@@ -20,19 +22,23 @@
 
   <meta name="theme-color" content="#14263d">
 
-  <link rel="canonical" href="https://fatemehchelcheleh.github.io/">
+  <!-- Main website address -->
+
+  <link rel="canonical" href="https://fatemehchelcheleh.vercel.app/">
+
+  <!-- Open Graph -->
 
   <meta property="og:type" content="website">
 
-  <meta property="og:title" content="Fatemeh Chelcheleh | Economics Researcher">
+  <meta property="og:title" content="Fatemeh Chelcheleh | Academic Portfolio">
 
-  <meta property="og:description" content="Academic research portfolio of Fatemeh Chelcheleh, focusing on Economics, Development Economics, Health Technology Demand, and Applied Econometrics.">
+  <meta property="og:description" content="Economics Researcher | Health Economics | Health Technology Assessment | Development Economics">
 
-  <meta property="og:url" content="https://fatemehchelcheleh.github.io/">
+  <meta property="og:url" content="https://fatemehchelcheleh.vercel.app/">
 
   <meta property="og:site_name" content="Fatemeh Chelcheleh">
 
-  <!-- Structured Data: Researcher Identity -->
+  <!-- Structured Data -->
 
   <script type="application/ld+json">
 
@@ -42,15 +48,15 @@
 
     "@type": "Person",
 
-    "@id": "https://fatemehchelcheleh.github.io/#person",
+    "@id": "https://fatemehchelcheleh.vercel.app/#person",
 
     "name": "Fatemeh Chelcheleh",
 
-    "url": "https://fatemehchelcheleh.github.io/",
+    "url": "https://fatemehchelcheleh.vercel.app/",
 
     "jobTitle": "Economics Researcher",
 
-    "description": "Economics researcher working on Development Economics, Health Technology Demand, Health Economics, and Applied Econometric Analysis.",
+    "description": "Economics researcher specializing in Health Economics, Development Economics, Health Technology Assessment, and Applied Econometric Research.",
 
     "email": "mailto:fchelcheleh@gmail.com",
 
@@ -74,7 +80,13 @@
 
       "Health Economics",
 
+      "Health Technology Assessment",
+
+      "Medical Imaging",
+
       "Health Technology Demand",
+
+      "Digital Health",
 
       "Applied Econometrics",
 
@@ -87,6 +99,8 @@
   }
 
   </script>
+
+  <!-- Fonts -->
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
 
@@ -172,6 +186,8 @@
 
     }
 
+    /* TOP BAR */
+
     .topbar {
 
       background: var(--navy);
@@ -200,11 +216,13 @@
 
     }
 
-    .topbar .gold {
+    .gold {
 
       color: var(--gold-light);
 
     }
+
+    /* NAVIGATION */
 
     header {
 
@@ -266,8 +284,6 @@
 
       font-size: 18px;
 
-      letter-spacing: -1px;
-
     }
 
     .brand-name {
@@ -294,8 +310,6 @@
 
       color: var(--muted);
 
-      margin-top: 1px;
-
     }
 
     .nav-links {
@@ -304,7 +318,7 @@
 
       align-items: center;
 
-      gap: 20px;
+      gap: 19px;
 
       list-style: none;
 
@@ -315,8 +329,6 @@
       font-size: 11px;
 
       color: #596473;
-
-      letter-spacing: .5px;
 
       transition: color .2s;
 
@@ -346,17 +358,37 @@
 
     }
 
+    /* HERO / ACADEMIC INTRODUCTION */
+
     .hero {
 
-      background:
+      background-color: #14263d;
 
-        linear-gradient(90deg, rgba(15,31,49,.97) 0%, rgba(15,31,49,.88) 58%, rgba(15,31,49,.62) 100%),
+      background-image:
 
-        url("https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=2000&q=85") center/cover;
+        linear-gradient(
+
+          90deg,
+
+          rgba(15,31,49,.96) 0%,
+
+          rgba(15,31,49,.86) 55%,
+
+          rgba(15,31,49,.62) 100%
+
+        ),
+
+        url("https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=2000&q=85");
+
+      background-position: center;
+
+      background-size: cover;
+
+      background-repeat: no-repeat;
 
       color: var(--white);
 
-      min-height: 570px;
+      min-height: 590px;
 
       display: flex;
 
@@ -386,9 +418,13 @@
 
       border-radius: 50%;
 
-      box-shadow: 0 0 0 45px rgba(212,190,145,.035),
+      box-shadow:
 
-                  0 0 0 90px rgba(212,190,145,.025);
+        0 0 0 45px rgba(212,190,145,.035),
+
+        0 0 0 90px rgba(212,190,145,.025);
+
+      pointer-events: none;
 
     }
 
@@ -430,8 +466,6 @@
 
       line-height: 1.12;
 
-      letter-spacing: -1.5px;
-
       margin-bottom: 25px;
 
     }
@@ -444,7 +478,7 @@
 
     .hero-description {
 
-      max-width: 610px;
+      max-width: 620px;
 
       color: #d6dce2;
 
@@ -516,6 +550,8 @@
 
     }
 
+    /* GENERAL SECTIONS */
+
     .section {
 
       padding: 90px 0;
@@ -576,6 +612,8 @@
 
     }
 
+    /* ABOUT */
+
     .about-grid {
 
       display: grid;
@@ -632,9 +670,11 @@
 
       font-size: 12px;
 
-      line-height: 1.9;
+      line-height: 2;
 
     }
+
+    /* EDUCATION */
 
     .education-list {
 
@@ -730,23 +770,7 @@
 
     }
 
-    .subheading {
-
-      color: var(--navy);
-
-      font-size: 12px;
-
-      font-weight: 700;
-
-      text-transform: uppercase;
-
-      letter-spacing: 1.4px;
-
-      margin-top: 14px;
-
-      margin-bottom: 5px;
-
-    }
+    /* RESEARCH PROJECTS */
 
     .project-grid {
 
@@ -794,6 +818,24 @@
 
     }
 
+    .subheading {
+
+      color: var(--navy);
+
+      font-size: 12px;
+
+      font-weight: 700;
+
+      text-transform: uppercase;
+
+      letter-spacing: 1.4px;
+
+      margin-top: 14px;
+
+      margin-bottom: 5px;
+
+    }
+
     .tag-row {
 
       display: flex;
@@ -836,11 +878,13 @@
 
     }
 
+    /* PUBLICATIONS */
+
     .publication-list {
 
       display: grid;
 
-      gap: 18px;
+      gap: 20px;
 
     }
 
@@ -850,7 +894,7 @@
 
       border: 1px solid var(--line);
 
-      padding: 28px 32px;
+      padding: 30px 32px;
 
       display: grid;
 
@@ -874,7 +918,7 @@
 
     .publication-card h3 {
 
-      font-size: 19px;
+      font-size: 20px;
 
     }
 
@@ -918,6 +962,130 @@
 
     }
 
+    /* JOURNAL DETAILS */
+
+    .journal-details {
+
+      margin-top: 22px;
+
+      padding: 24px;
+
+      background: #f7f5ef;
+
+      border-left: 3px solid var(--gold);
+
+    }
+
+    .journal-details h4 {
+
+      font-family: var(--serif);
+
+      font-size: 17px;
+
+      color: var(--navy);
+
+      margin-bottom: 15px;
+
+    }
+
+    .journal-meta {
+
+      display: grid;
+
+      grid-template-columns: repeat(2, 1fr);
+
+      gap: 12px 25px;
+
+      margin-bottom: 17px;
+
+    }
+
+    .journal-meta div {
+
+      font-size: 11px;
+
+      color: #69737e;
+
+    }
+
+    .journal-meta strong {
+
+      display: block;
+
+      color: var(--navy);
+
+      font-size: 10px;
+
+      letter-spacing: .7px;
+
+      text-transform: uppercase;
+
+      margin-bottom: 3px;
+
+    }
+
+    .journal-indexing {
+
+      border-top: 1px solid #e3dfd5;
+
+      padding-top: 14px;
+
+      margin-top: 12px;
+
+    }
+
+    .journal-indexing strong {
+
+      display: block;
+
+      color: var(--navy);
+
+      font-size: 10px;
+
+      letter-spacing: .7px;
+
+      text-transform: uppercase;
+
+      margin-bottom: 8px;
+
+    }
+
+    .index-tags {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      gap: 7px;
+
+    }
+
+    .index-tags span {
+
+      background: #eae7dd;
+
+      color: #596473;
+
+      padding: 5px 9px;
+
+      font-size: 10px;
+
+    }
+
+    .journal-note {
+
+      margin-top: 12px;
+
+      font-size: 10px;
+
+      color: #7b838b;
+
+      line-height: 1.7;
+
+    }
+
+    /* EXPERIENCE */
+
     .experience-grid {
 
       display: grid;
@@ -949,6 +1117,8 @@
       margin-bottom: 9px;
 
     }
+
+    /* SKILLS */
 
     .skills-layout {
 
@@ -996,7 +1166,7 @@
 
     }
 
-    /* Academic Profiles */
+    /* ACADEMIC PROFILES */
 
     .academic-profiles-grid {
 
@@ -1088,6 +1258,8 @@
 
     }
 
+    /* CONTACT */
+
     .contact-section {
 
       background: var(--navy);
@@ -1178,6 +1350,8 @@
 
     }
 
+    /* FOOTER */
+
     footer {
 
       background: #0e1c2d;
@@ -1209,6 +1383,8 @@
       color: var(--gold-light);
 
     }
+
+    /* RESPONSIVE DESIGN */
 
     @media (max-width: 850px) {
 
@@ -1302,7 +1478,7 @@
 
         min-height: 540px;
 
-        background-position: 58% center;
+        background-position: center;
 
       }
 
@@ -1372,6 +1548,12 @@
 
       }
 
+      .journal-meta {
+
+        grid-template-columns: 1fr;
+
+      }
+
       .contact-grid {
 
         gap: 11px;
@@ -1438,7 +1620,13 @@
 
       </a>
 
-      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" onclick="toggleMenu()">☰</button>
+      <button class="menu-toggle"
+
+        aria-label="Open navigation"
+
+        aria-expanded="false"
+
+        onclick="toggleMenu()">☰</button>
 
       <ul class="nav-links" id="navLinks">
 
@@ -1466,33 +1654,55 @@
 
   <main>
 
+    <!-- HERO -->
+
     <section class="hero" id="home">
 
       <div class="container">
 
         <div class="hero-content">
 
-          <div class="eyebrow">Economics Researcher</div>
+          <div class="eyebrow">
 
-          <h1>Fatemeh<br><span>Chelcheleh</span></h1>
+            Economics Researcher
+
+          </div>
+
+          <h1>
+
+            Fatemeh<br>
+
+            <span>Chelcheleh</span>
+
+          </h1>
 
           <p class="hero-description">
 
-            Research in Economics, with a focus on Development Economics,
+            Research in Economics, with a focus on Health Economics,
 
-            Health Technology Demand, and Applied Econometric Analysis.
+            Development Economics, Health Technology Assessment,
 
-            Exploring the economic dimensions of healthcare technologies
+            and Applied Econometric Research. Exploring the economic
 
-            through empirical research and quantitative methods.
+            dimensions of healthcare technologies through empirical
+
+            investigation and quantitative methods.
 
           </p>
 
           <div class="hero-actions">
 
-            <a href="#research" class="button button-primary">Explore Research</a>
+            <a href="#research" class="button button-primary">
 
-            <a href="#contact" class="button button-outline">Get in Touch</a>
+              Explore Research
+
+            </a>
+
+            <a href="#contact" class="button button-outline">
+
+              Get in Touch
+
+            </a>
 
           </div>
 
@@ -1501,6 +1711,8 @@
       </div>
 
     </section>
+
+    <!-- ABOUT -->
 
     <section class="section section-white" id="about">
 
@@ -1522,39 +1734,45 @@
 
             <p>
 
-              Fatemeh Chelcheleh is an economics researcher with an academic
+              Fatemeh Chelcheleh is an economics researcher with an
 
-              background in Economics and Development and Planning. Her
+              academic background in Economics and Development and
 
-              research has focused on the demand for advanced health
+              Planning. Her research has focused on the demand for
 
-              technologies across developed and developing countries,
+              advanced health technologies across developed and
 
-              combining economic analysis with empirical investigation.
+              developing countries, combining economic analysis
 
-            </p>
-
-            <p>
-
-              Her research experience includes cross-country panel data
-
-              analysis and time-series econometric research on healthcare
-
-              technology demand. She has contributed to research projects
-
-              involving health technology assessment, economic evaluation,
-
-              data analysis, and academic writing.
+              with empirical investigation.
 
             </p>
 
             <p>
 
-              Her academic experience also includes student research
+              Her research interests include Health Economics,
 
-              leadership, editorial work, teaching, and the organization
+              Health Technology Assessment, medical imaging,
 
-              of academic and professional training activities.
+              healthcare innovation, and the economic evaluation
+
+              of health technologies. Her research experience
+
+              includes cross-country panel data analysis and
+
+              time-series econometric research.
+
+            </p>
+
+            <p>
+
+              Her academic experience also includes student
+
+              research leadership, editorial work, teaching,
+
+              academic writing, and the organization of
+
+              educational and research activities.
 
             </p>
 
@@ -1570,7 +1788,11 @@
 
               Development and Planning<br>
 
-              Health Technology Research<br>
+              Health Economics<br>
+
+              Health Technology Assessment<br>
+
+              Medical Imaging Research<br>
 
               Applied Econometrics<br>
 
@@ -1587,6 +1809,8 @@
       </div>
 
     </section>
+
+    <!-- EDUCATION -->
 
     <section class="section" id="education">
 
@@ -1632,6 +1856,8 @@
 
     </section>
 
+    <!-- RESEARCH -->
+
     <section class="section section-white" id="research">
 
       <div class="container">
@@ -1656,11 +1882,11 @@
 
             <h3>
 
-              Evaluating the Demand for Innovative Health Technologies
+              Evaluating the Demand for Advanced Health Technologies
 
-              in Developed and Developing Countries: A Case Study of MRI,
+              in Developed and Developing Countries: A Case Study
 
-              CT Scanning, and Diagnostic Radiology
+              of MRI, CT Scanning, and Diagnostic Radiology
 
             </h3>
 
@@ -1672,9 +1898,9 @@
 
               diagnostic health technologies across developed and
 
-              developing countries, examining economic and healthcare
+              developing countries, examining economic and
 
-              factors associated with technology demand.
+              healthcare-related determinants of technology demand.
 
             </p>
 
@@ -1699,6 +1925,8 @@
               <span class="tag">Random Effects</span>
 
               <span class="tag">Health Economics</span>
+
+              <span class="tag">Technology Demand</span>
 
             </div>
 
@@ -1728,15 +1956,15 @@
 
             <p>
 
-              A separate research project conducted in collaboration
+              A research project conducted in collaboration between
 
-              between the Ministry of Health and Medical Education
+              the Ministry of Health and Medical Education of Iran
 
-              of Iran and Allameh Tabataba'i University. The study
+              and Allameh Tabataba'i University. The study investigates
 
-              investigates demand for seven advanced medical technologies
+              demand for seven medical technologies using annual
 
-              using annual Iranian data covering 2000–2024.
+              Iranian data covering 2000–2024.
 
             </p>
 
@@ -1744,11 +1972,11 @@
 
             <p>
 
-              Contribution to econometric estimation, empirical analysis,
+              Contribution to econometric estimation, empirical
 
-              investigation of demand determinants, and academic
+              analysis, investigation of demand determinants,
 
-              article writing.
+              and academic article writing.
 
             </p>
 
@@ -1782,6 +2010,8 @@
 
     </section>
 
+    <!-- PUBLICATIONS -->
+
     <section class="section" id="publications">
 
       <div class="container">
@@ -1798,6 +2028,8 @@
 
         <div class="publication-list">
 
+          <!-- PUBLISHED ARTICLE -->
+
           <article class="publication-card">
 
             <div class="publication-index">01</div>
@@ -1806,7 +2038,11 @@
 
               <div class="date">2026 · Published</div>
 
-              <h3>The Application of Modern Health Technologies in Iran</h3>
+              <h3>
+
+                The Application of Modern Health Technologies in Iran
+
+              </h3>
 
               <p class="authors">
 
@@ -1818,9 +2054,13 @@
 
               <p>
 
-                Journal of Student Research Committee,
+                <strong>
 
-                Sabzevar University of Medical Sciences.
+                  Journal of Student Research Committee
+
+                </strong><br>
+
+                Sabzevar University of Medical Sciences
 
               </p>
 
@@ -1832,9 +2072,89 @@
 
               <span class="status">Published</span>
 
+              <!-- JOURNAL INFORMATION -->
+
+              <div class="journal-details">
+
+                <h4>Journal Information</h4>
+
+                <div class="journal-meta">
+
+                  <div>
+
+                    <strong>Publication Frequency</strong>
+
+                    Quarterly
+
+                  </div>
+
+                  <div>
+
+                    <strong>Print ISSN</strong>
+
+                    2008-0328
+
+                  </div>
+
+                  <div>
+
+                    <strong>Online ISSN</strong>
+
+                    2423-8104
+
+                  </div>
+
+                  <div>
+
+                    <strong>Publisher</strong>
+
+                    Sabzevar University of Medical Sciences
+
+                  </div>
+
+                </div>
+
+                <div class="journal-indexing">
+
+                  <strong>Indexing and Abstracting</strong>
+
+                  <div class="index-tags">
+
+                    <span>World Health Organization</span>
+
+                    <span>DOAJ</span>
+
+                    <span>SID</span>
+
+                    <span>J-Gate</span>
+
+                    <span>Index Copernicus</span>
+
+                    <span>NICUs</span>
+
+                  </div>
+
+                </div>
+
+                <p class="journal-note">
+
+                  Journal information and indexing services are
+
+                  presented as reported by the journal. Please
+
+                  consult the journal's official website for
+
+                  the latest indexing and publication details.
+
+                </p>
+
+              </div>
+
             </div>
 
           </article>
+
+          <!-- MANUSCRIPT UNDER REVIEW -->
 
           <article class="publication-card">
 
@@ -1842,7 +2162,11 @@
 
             <div>
 
-              <div class="date">Research Article · Revised Manuscript Submitted</div>
+              <div class="date">
+
+                Research Article · Revised Manuscript Submitted
+
+              </div>
 
               <h3>
 
@@ -1886,13 +2210,19 @@
 
     </section>
 
+    <!-- EXPERIENCE -->
+
     <section class="section section-white" id="experience">
 
       <div class="container">
 
         <div class="section-heading">
 
-          <div class="section-label">Academic and Professional Activities</div>
+          <div class="section-label">
+
+            Academic and Professional Activities
+
+          </div>
 
           <h2>Academic Experience</h2>
 
@@ -1910,13 +2240,11 @@
 
             <p>
 
-              Student Scientific Economics Journal. Founded and
+              Student Scientific Economics Journal. Contributed
 
-              contributed to the development of an academic
+              to the development of an academic student publication,
 
-              student publication, including editorial and
-
-              organizational responsibilities.
+              including editorial and organizational responsibilities.
 
             </p>
 
@@ -1924,17 +2252,17 @@
 
           <article class="experience-card">
 
-            <div class="date">2021 – 2023</div>
+            <div class="date">2019 – 2023</div>
 
-            <h3>Founder and First Secretary</h3>
+            <h3>Editor-in-Chief and Secretary</h3>
 
             <p>
 
               Undergraduate Scientific Research Economics Association.
 
-              Established and coordinated academic activities
+              Coordinated academic activities, research initiatives,
 
-              and student research initiatives.
+              and student educational programs.
 
             </p>
 
@@ -2002,9 +2330,7 @@
 
               Contributed to the production of educational
 
-              economics podcasts and academic communication
-
-              activities.
+              economics podcasts and academic communication activities.
 
             </p>
 
@@ -2015,6 +2341,8 @@
       </div>
 
     </section>
+
+    <!-- SKILLS -->
 
     <section class="section" id="skills">
 
@@ -2052,6 +2380,8 @@
 
               <span class="skill">Input–Output Analysis</span>
 
+              <span class="skill">Health Technology Assessment</span>
+
             </div>
 
           </div>
@@ -2088,7 +2418,7 @@
 
     </section>
 
-    <!-- Academic Profiles & Research Databases -->
+    <!-- ACADEMIC PROFILES -->
 
     <section class="section section-white" id="academic-profiles">
 
@@ -2108,17 +2438,25 @@
 
           <a class="academic-profile"
 
-             href="https://scholar.google.com/citations?user=vNatkWgAAAAJ&hl=en"
+            href="https://scholar.google.com/citations?user=vNatkWgAAAAJ&hl=en"
 
-             target="_blank" rel="noopener noreferrer">
+            target="_blank" rel="noopener noreferrer">
 
             <div class="academic-profile-content">
 
-              <span class="academic-profile-label">Citation Profile</span>
+              <span class="academic-profile-label">
+
+                Citation Profile
+
+              </span>
 
               <h3>Google Scholar</h3>
 
-              <p>Academic publications, citations, and research profile.</p>
+              <p>
+
+                Academic publications, citations, and research profile.
+
+              </p>
 
             </div>
 
@@ -2128,17 +2466,25 @@
 
           <a class="academic-profile"
 
-             href="https://www.ncbi.nlm.nih.gov/myncbi/fatemeh.chelcheleh.1/bibliography/public/"
+            href="https://www.ncbi.nlm.nih.gov/myncbi/fatemeh.chelcheleh.1/bibliography/public/"
 
-             target="_blank" rel="noopener noreferrer">
+            target="_blank" rel="noopener noreferrer">
 
             <div class="academic-profile-content">
 
-              <span class="academic-profile-label">Research Bibliography</span>
+              <span class="academic-profile-label">
+
+                Research Bibliography
+
+              </span>
 
               <h3>PubMed · My NCBI</h3>
 
-              <p>Public bibliography and indexed biomedical research records.</p>
+              <p>
+
+                Public bibliography and indexed biomedical research records.
+
+              </p>
 
             </div>
 
@@ -2148,17 +2494,25 @@
 
           <a class="academic-profile"
 
-             href="https://orcid.org/0009-0006-7964-5814"
+            href="https://orcid.org/0009-0006-7964-5814"
 
-             target="_blank" rel="noopener noreferrer">
+            target="_blank" rel="noopener noreferrer">
 
             <div class="academic-profile-content">
 
-              <span class="academic-profile-label">Researcher Identifier</span>
+              <span class="academic-profile-label">
+
+                Researcher Identifier
+
+              </span>
 
               <h3>ORCID</h3>
 
-              <p>Persistent digital identifier for research activities.</p>
+              <p>
+
+                Persistent digital identifier for research activities.
+
+              </p>
 
             </div>
 
@@ -2168,17 +2522,25 @@
 
           <a class="academic-profile"
 
-             href="https://www.linkedin.com/in/fatemeh-chelcheleh-15a90441b/"
+            href="https://www.linkedin.com/in/fatemeh-chelcheleh-15a90441b/"
 
-             target="_blank" rel="noopener noreferrer">
+            target="_blank" rel="noopener noreferrer">
 
             <div class="academic-profile-content">
 
-              <span class="academic-profile-label">Professional Network</span>
+              <span class="academic-profile-label">
+
+                Professional Network
+
+              </span>
 
               <h3>LinkedIn</h3>
 
-              <p>Professional background and academic experience.</p>
+              <p>
+
+                Professional background and academic experience.
+
+              </p>
 
             </div>
 
@@ -2191,6 +2553,8 @@
       </div>
 
     </section>
+
+    <!-- CONTACT -->
 
     <section class="contact-section" id="contact">
 
@@ -2212,7 +2576,7 @@
 
           and professional inquiries, please use the contact
 
-          channel below.
+          channels below.
 
         </p>
 
@@ -2228,9 +2592,9 @@
 
           <a class="contact-item"
 
-             href="https://www.linkedin.com/in/fatemeh-chelcheleh-15a90441b/"
+            href="https://www.linkedin.com/in/fatemeh-chelcheleh-15a90441b/"
 
-             target="_blank" rel="noopener noreferrer">
+            target="_blank" rel="noopener noreferrer">
 
             <span>LinkedIn</span>
 
@@ -2240,9 +2604,9 @@
 
           <a class="contact-item"
 
-             href="https://orcid.org/0009-0006-7964-5814"
+            href="https://orcid.org/0009-0006-7964-5814"
 
-             target="_blank" rel="noopener noreferrer">
+            target="_blank" rel="noopener noreferrer">
 
             <span>ORCID</span>
 
@@ -2258,13 +2622,23 @@
 
   </main>
 
+  <!-- FOOTER -->
+
   <footer>
 
     <div class="container footer-inner">
 
-      <div>© <span id="year"></span> Fatemeh Chelcheleh. All rights reserved.</div>
+      <div>
 
-      <div>Academic Portfolio <span>·</span> Economics & Research</div>
+        © <span id="year"></span> Fatemeh Chelcheleh. All rights reserved.
+
+      </div>
+
+      <div>
+
+        Academic Portfolio <span>·</span> Economics & Research
+
+      </div>
 
     </div>
 
@@ -2292,15 +2666,19 @@
 
         document.getElementById("navLinks").classList.remove("open");
 
-        document.querySelector(".menu-toggle").textContent = "☰";
+        const button = document.querySelector(".menu-toggle");
 
-        document.querySelector(".menu-toggle").setAttribute("aria-expanded", "false");
+        button.textContent = "☰";
+
+        button.setAttribute("aria-expanded", "false");
 
       });
 
     });
 
-    document.getElementById("year").textContent = new Date().getFullYear();
+    document.getElementById("year").textContent =
+
+      new Date().getFullYear();
 
   </script>
 
